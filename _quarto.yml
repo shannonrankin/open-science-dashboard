@@ -34,8 +34,8 @@ website:
     contents:
       - href: index.qmd
         text: Home
-      - href: content/dashboard.qmd
-        text: "Open Science Dashboard"
+      - href: content/tips.qmd
+        text: "Open Science Tips"
       - href: content/givingBack.qmd
         text: Submit Example to Dashboard
       - href: content/instructions.qmd
