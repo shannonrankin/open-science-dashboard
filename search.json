@@ -73,6 +73,72 @@
     ]
   },
   {
+    "objectID": "content/tips_contribute.html",
+    "href": "content/tips_contribute.html",
+    "title": "Contribute an Open Science Tip",
+    "section": "",
+    "text": "Got an open science practice worth sharing? We’d love to feature it! Tips are community-contributed and curator-reviewed before appearing on the site."
+  },
+  {
+    "objectID": "content/tips_contribute.html#what-happens-after-you-submit",
+    "href": "content/tips_contribute.html#what-happens-after-you-submit",
+    "title": "Contribute an Open Science Tip",
+    "section": "What Happens After You Submit",
+    "text": "What Happens After You Submit\nOnce submitted, a curator will review your tip and take one of three actions:\n\n\n\n\n\n\n\nDecision\nWhat happens\n\n\n\n\n✅ Accept\nCurator applies the tip-accepted label → tip is automatically added to the site\n\n\n✏️ Modify & accept\nCurator edits the issue body, then applies tip-accepted\n\n\n❌ Decline\nIssue is closed with a comment explaining why\n\n\n\nYou’ll be notified on the issue thread either way."
+  },
+  {
+    "objectID": "content/tips_contribute.html#tip-writing-guidelines",
+    "href": "content/tips_contribute.html#tip-writing-guidelines",
+    "title": "Contribute an Open Science Tip",
+    "section": "Tip Writing Guidelines",
+    "text": "Tip Writing Guidelines\n\n\n\n\n\n\nTip📋 What makes a good tip?\n\n\n\n\n\n\nShort name (3–5 words): memorable and easy to scan\nTip text (2–4 sentences): explain what it is, why it matters, and how to get started\nLink: stable, authoritative source — official docs, OSF, institutional or journal sites preferred\nImage (optional): a logo, icon, or illustration that represents the tip. Must be openly licensed (CC0, CC BY, or public domain) and under 120 kB"
+  },
+  {
+    "objectID": "content/tips_contribute.html#categories",
+    "href": "content/tips_contribute.html#categories",
+    "title": "Contribute an Open Science Tip",
+    "section": "Categories",
+    "text": "Categories\nChoose the category that best fits your tip:\n\n\n\nIcon\nCategory\n\n\n\n\n📋\nPreregistration\n\n\n📂\nOpen Data\n\n\n🔁\nReproducibility\n\n\n🛠️\nOpen Tools & Software\n\n\n📝\nTransparent Reporting\n\n\n🤝\nCommunity & Collaboration"
+  },
+  {
+    "objectID": "content/tips_contribute.html#image-guidelines",
+    "href": "content/tips_contribute.html#image-guidelines",
+    "title": "Contribute an Open Science Tip",
+    "section": "Image Guidelines",
+    "text": "Image Guidelines\n\n\n\n\n\n\nWarning🖼️ Image requirements\n\n\n\n\nFile size must be under 120 kB — larger images will be flagged automatically and excluded\nProvide a direct URL to a publicly accessible image (e.g. hosted on GitHub, OSF, or Wikimedia Commons)\nAccepted formats: PNG, JPG, WebP, GIF\nImage must be openly licensed (CC0, CC BY, or public domain)\n\nIf your image is too large, tools like Squoosh can reduce file size without noticeable quality loss."
+  },
+  {
+    "objectID": "content/tips_contribute.html#for-curators",
+    "href": "content/tips_contribute.html#for-curators",
+    "title": "Contribute an Open Science Tip",
+    "section": "For Curators",
+    "text": "For Curators\n\n\n\n\n\n\nNote🔧 Curator workflow\n\n\n\n\n\n\nReview the submitted issue for quality, accuracy, and fit with the project\nIf edits are needed, modify the issue body directly before labeling\nApply the label tip-accepted to trigger the automation\nThe GitHub Action will:\n\nParse the issue fields\nValidate and download any submitted image\nAppend the new tip to _code/tips.yaml\nCommit the changes and trigger a site re-render and deploy\nPost a confirmation comment and close the issue\n\n\nIf the automation cannot parse a field, it will comment on the issue with the specific error rather than failing silently. Re-apply the tip-accepted label after fixing to retry."
+  },
+  {
+    "objectID": "content/tips_contribute.html#project-file-structure",
+    "href": "content/tips_contribute.html#project-file-structure",
+    "title": "Contribute an Open Science Tip",
+    "section": "Project File Structure",
+    "text": "Project File Structure\n_code/\n  tips.yaml           ← all tips live here (YAML, one entry per tip)\n  tips-card.js        ← card navigation and rendering logic\ntip.css               ← card styling (swap font via --tip-font CSS variable)\nindex.qmd             ← home page with the tip card embedded\ncontent/\n  tip-images/         ← thumbnail images (auto-populated by GitHub Action)\n  tips_contribute.qmd ← this page\n.github/\n  ISSUE_TEMPLATE/\n    submit-a-tip.yml  ← structured tip submission form\n  workflows/\n    add-tip.yml       ← automation: tip-accepted label → parse → commit → deploy\n    deploy.yml        ← Quarto render + GitHub Pages deploy"
+  },
+  {
+    "objectID": "content/dashboard.html",
+    "href": "content/dashboard.html",
+    "title": "Examples Dashboard",
+    "section": "",
+    "text": "Need Instructions? Here you go!\n\nexamples  = transpose(r_examples)\nallTools  = r_all_tools\nallKws    = r_all_keywords\nsubmitUrl = r_submit_url\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nhtml`\n&lt;div class=\"dash-header\"&gt;\n  &lt;div class=\"dash-header-inner\"&gt;\n    &lt;div class=\"dash-eyebrow\"&gt;Resource Library&lt;/div&gt;\n    &lt;h1 class=\"dash-title\"&gt;Open Science Tools Dashboard&lt;/h1&gt;\n    &lt;p class=\"dash-subtitle\"&gt;\n      Discover community-contributed examples across tools and topics.\n      Filter below, or\n      &lt;a href=\"${submitUrl}\" target=\"_blank\" rel=\"noopener\" class=\"submit-link\"&gt;\n        submit your own ↗\n      &lt;/a&gt;\n    &lt;/p&gt;\n  &lt;/div&gt;\n&lt;/div&gt;`\n\n\n\n\n\n\n\nviewof rawSearch = Inputs.text({\n  placeholder: \"Search by title, description, author…\",\n  label: null,\n  submit: false,\n  attributes: { \"aria-label\": \"Search examples\" }\n})\n\n// ── Tools multi-select ────────────────────────────────────────────────────────\nviewof rawTools = Inputs.select(allTools, {\n  label: \"Filter by Tool\",\n  multiple: true,\n  size: Math.min(allTools.length, 8),\n  attributes: { \"aria-label\": \"Filter by tool type\" }\n})\n\n// ── Keywords multi-select ─────────────────────────────────────────────────────\nviewof rawKeywords = Inputs.select(allKws, {\n  label: \"Filter by Keyword\",\n  multiple: true,\n  size: Math.min(allKws.length, 8),\n  attributes: { \"aria-label\": \"Filter by keyword\" }\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nselectedTools    = Array.from(rawTools)\nselectedKeywords = Array.from(rawKeywords)\nsearchQuery      = rawSearch.toLowerCase().trim()\n\n// Filter examples — OR logic within tools, OR logic within keywords\nfiltered = examples.filter(ex =&gt; {\n  // 1. Text search across title, description, author, tags\n  const textMatch =\n    !searchQuery ||\n    ex.title.toLowerCase().includes(searchQuery) ||\n    ex.description.toLowerCase().includes(searchQuery) ||\n    (ex.author || \"\").toLowerCase().includes(searchQuery) ||\n    ex.tools.toLowerCase().includes(searchQuery) ||\n    ex.keywords.toLowerCase().includes(searchQuery)\n\n  // 2. Tools filter: passes if no tools selected, OR example has ≥1 match\n  const exTools  = ex.tools ? ex.tools.split(\"|\").map(t =&gt; t.trim()) : []\n  const toolMatch =\n    selectedTools.length === 0 ||\n    selectedTools.some(t =&gt; exTools.includes(t))\n\n  // 3. Keywords filter: same OR logic\n  const exKws   = ex.keywords ? ex.keywords.split(\"|\").map(k =&gt; k.trim()) : []\n  const kwMatch =\n    selectedKeywords.length === 0 ||\n    selectedKeywords.some(k =&gt; exKws.includes(k))\n\n  return textMatch && toolMatch && kwMatch\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nfunction clearText(viewofEl) {\n  const input = viewofEl.querySelector(\"input\")\n  if (input) { input.value = \"\"; input.dispatchEvent(new Event(\"input\", { bubbles: true })) }\n}\n\nfunction clearSelect(viewofEl) {\n  const select = viewofEl.querySelector(\"select\")\n  if (select) {\n    Array.from(select.options).forEach(o =&gt; { o.selected = false })\n    select.dispatchEvent(new Event(\"input\", { bubbles: true }))\n  }\n}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nhtml`\n&lt;div class=\"results-bar\"&gt;\n  &lt;span class=\"results-count\"&gt;\n    ${filtered.length === examples.length\n      ? `Showing all &lt;strong&gt;${examples.length}&lt;/strong&gt; examples`\n      : `Showing &lt;strong&gt;${filtered.length}&lt;/strong&gt; of ${examples.length} examples`}\n  &lt;/span&gt;\n  ${(selectedTools.length &gt; 0 || selectedKeywords.length &gt; 0 || searchQuery)\n    ? html`&lt;button class=\"clear-btn\" onclick=${() =&gt; {\n        clearText(viewof rawSearch)\n        clearSelect(viewof rawTools)\n        clearSelect(viewof rawKeywords)\n      }}&gt;✕ Clear all filters&lt;/button&gt;`\n    : \"\"}\n&lt;/div&gt;`\n\n\n\n\n\n\n\nfunction renderTag(label, type) {\n  return html`&lt;span class=\"tag tag-${type}\"&gt;${label}&lt;/span&gt;`\n}\n\n// ── Card renderer ──────────────────────────────────────────────────────────────\nfunction renderCard(ex) {\n  const toolTags = ex.tools\n    ? ex.tools.split(\"|\").map(t =&gt; renderTag(t.trim(), \"tool\"))\n    : []\n  const kwTags = ex.keywords\n    ? ex.keywords.split(\"|\").map(k =&gt; renderTag(k.trim(), \"keyword\"))\n    : []\n\n  const hasImage = ex.image &&\n    !ex.image.endsWith(\"/\") &&\n    ex.image !== \"\"\n\n  return html`\n    &lt;article class=\"ex-card\"&gt;\n      &lt;div class=\"card-img-wrap ${hasImage ? \"\" : \"card-img-placeholder\"}\"&gt;\n        ${hasImage\n          ? html`&lt;img\n               src=\"${ex.image}\"\n               alt=\"${ex.title}\"\n               class=\"card-img\"\n               loading=\"lazy\"\n               onerror=\"this.parentElement.classList.add('card-img-placeholder'); this.remove()\"\n             /&gt;`\n          : html`&lt;span class=\"placeholder-icon\" aria-hidden=\"true\"&gt;◈&lt;/span&gt;`}\n      &lt;/div&gt;\n      &lt;div class=\"card-body\"&gt;\n        &lt;h3 class=\"card-title\"&gt;\n          &lt;a href=\"${ex.url}\" target=\"_blank\" rel=\"noopener\"&gt;${ex.title}&lt;/a&gt;\n        &lt;/h3&gt;\n        &lt;p class=\"card-desc\"&gt;${ex.description}&lt;/p&gt;\n        ${ex.author\n          ? html`&lt;p class=\"card-author\"&gt;by ${ex.author}&lt;/p&gt;`\n          : \"\"}\n        &lt;div class=\"card-tags\"&gt;\n          ${toolTags}\n          ${kwTags}\n        &lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/article&gt;`\n}\n\n// ── Render grid or empty state ─────────────────────────────────────────────────\nfiltered.length === 0\n  ? html`\n    &lt;div class=\"empty-state\"&gt;\n      &lt;div class=\"empty-icon\" aria-hidden=\"true\"&gt;◈&lt;/div&gt;\n      &lt;p&gt;No examples match your current filters.&lt;/p&gt;\n      &lt;p&gt;\n        &lt;a href=\"${submitUrl}\" target=\"_blank\" rel=\"noopener\"&gt;\n          Know one that should be here? Submit it ↗\n        &lt;/a&gt;\n      &lt;/p&gt;\n    &lt;/div&gt;`\n  : html`&lt;div class=\"card-grid\"&gt;${filtered.map(renderCard)}&lt;/div&gt;`\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nhtml`\n&lt;div class=\"submit-cta\"&gt;\n  &lt;div class=\"submit-cta-inner\"&gt;\n    &lt;div class=\"submit-icon\" aria-hidden=\"true\"&gt;✦&lt;/div&gt;\n    &lt;h2&gt;Know a great example?&lt;/h2&gt;\n    &lt;p&gt;\n      Contributions from the community keep this dashboard growing.\n      Submit a resource using our GitHub Issue template — an admin will\n      review it and add it to the next site build.\n    &lt;/p&gt;\n    &lt;a href=\"${submitUrl}\" target=\"_blank\" rel=\"noopener\" class=\"submit-btn\"&gt;\n      Submit an Example ↗\n    &lt;/a&gt;\n  &lt;/div&gt;\n&lt;/div&gt;`"
+  },
+  {
+    "objectID": "content/tips.html",
+    "href": "content/tips.html",
+    "title": "Open Science Dashboard",
+    "section": "",
+    "text": "✨ Open Science Tip\n\n  \n\n    \n    \n      💡Open Science\n    \n\n    \n    \n      Loading tip…\n      \n    \n\n    \n    \n\n    \n    \n      \n        Learn more\n        →\n      \n\n      \n        ← Prev\n        — / —\n        Next →\n        🔀\n      \n    \n\n  \n\n  \n  \n    Got a tip to share?\n    Learn how to contribute\n    or\n    submit directly via GitHub →",
+    "crumbs": [
+      "Open Science Tips"
+    ]
+  },
+  {
     "objectID": "content/instructions.html",
     "href": "content/instructions.html",
     "title": "Dashboard Setup & Maintenance Guide",
@@ -157,68 +223,9 @@
     "href": "index.html",
     "title": "Open Science Dashboard",
     "section": "",
-    "text": "✨ Open Science Tip\n\n  \n\n    \n    \n      💡Open Science\n    \n\n    \n    \n      Loading tip…\n      \n    \n\n    \n    \n\n    \n    \n      \n        Learn more\n        →\n      \n\n      \n        ← Prev\n        — / —\n        Next →\n        🔀\n      \n    \n\n  \n\n  \n  \n    Got a tip to share?\n    Learn how to contribute\n    or\n    submit directly via GitHub →",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "content/tips_contribute.html",
-    "href": "content/tips_contribute.html",
-    "title": "Contribute an Open Science Tip",
-    "section": "",
-    "text": "Got an open science practice worth sharing? We’d love to feature it! Tips are community-contributed and curator-reviewed before appearing on the site."
-  },
-  {
-    "objectID": "content/tips_contribute.html#what-happens-after-you-submit",
-    "href": "content/tips_contribute.html#what-happens-after-you-submit",
-    "title": "Contribute an Open Science Tip",
-    "section": "What Happens After You Submit",
-    "text": "What Happens After You Submit\nOnce submitted, a curator will review your tip and take one of three actions:\n\n\n\n\n\n\n\nDecision\nWhat happens\n\n\n\n\n✅ Accept\nCurator applies the tip-accepted label → tip is automatically added to the site\n\n\n✏️ Modify & accept\nCurator edits the issue body, then applies tip-accepted\n\n\n❌ Decline\nIssue is closed with a comment explaining why\n\n\n\nYou’ll be notified on the issue thread either way."
-  },
-  {
-    "objectID": "content/tips_contribute.html#tip-writing-guidelines",
-    "href": "content/tips_contribute.html#tip-writing-guidelines",
-    "title": "Contribute an Open Science Tip",
-    "section": "Tip Writing Guidelines",
-    "text": "Tip Writing Guidelines\n\n\n\n\n\n\nTip📋 What makes a good tip?\n\n\n\n\n\n\nShort name (3–5 words): memorable and easy to scan\nTip text (2–4 sentences): explain what it is, why it matters, and how to get started\nLink: stable, authoritative source — official docs, OSF, institutional or journal sites preferred\nImage (optional): a logo, icon, or illustration that represents the tip. Must be openly licensed (CC0, CC BY, or public domain) and under 120 kB"
-  },
-  {
-    "objectID": "content/tips_contribute.html#categories",
-    "href": "content/tips_contribute.html#categories",
-    "title": "Contribute an Open Science Tip",
-    "section": "Categories",
-    "text": "Categories\nChoose the category that best fits your tip:\n\n\n\nIcon\nCategory\n\n\n\n\n📋\nPreregistration\n\n\n📂\nOpen Data\n\n\n🔁\nReproducibility\n\n\n🛠️\nOpen Tools & Software\n\n\n📝\nTransparent Reporting\n\n\n🤝\nCommunity & Collaboration"
-  },
-  {
-    "objectID": "content/tips_contribute.html#image-guidelines",
-    "href": "content/tips_contribute.html#image-guidelines",
-    "title": "Contribute an Open Science Tip",
-    "section": "Image Guidelines",
-    "text": "Image Guidelines\n\n\n\n\n\n\nWarning🖼️ Image requirements\n\n\n\n\nFile size must be under 120 kB — larger images will be flagged automatically and excluded\nProvide a direct URL to a publicly accessible image (e.g. hosted on GitHub, OSF, or Wikimedia Commons)\nAccepted formats: PNG, JPG, WebP, GIF\nImage must be openly licensed (CC0, CC BY, or public domain)\n\nIf your image is too large, tools like Squoosh can reduce file size without noticeable quality loss."
-  },
-  {
-    "objectID": "content/tips_contribute.html#for-curators",
-    "href": "content/tips_contribute.html#for-curators",
-    "title": "Contribute an Open Science Tip",
-    "section": "For Curators",
-    "text": "For Curators\n\n\n\n\n\n\nNote🔧 Curator workflow\n\n\n\n\n\n\nReview the submitted issue for quality, accuracy, and fit with the project\nIf edits are needed, modify the issue body directly before labeling\nApply the label tip-accepted to trigger the automation\nThe GitHub Action will:\n\nParse the issue fields\nValidate and download any submitted image\nAppend the new tip to _code/tips.yaml\nCommit the changes and trigger a site re-render and deploy\nPost a confirmation comment and close the issue\n\n\nIf the automation cannot parse a field, it will comment on the issue with the specific error rather than failing silently. Re-apply the tip-accepted label after fixing to retry."
-  },
-  {
-    "objectID": "content/tips_contribute.html#project-file-structure",
-    "href": "content/tips_contribute.html#project-file-structure",
-    "title": "Contribute an Open Science Tip",
-    "section": "Project File Structure",
-    "text": "Project File Structure\n_code/\n  tips.yaml           ← all tips live here (YAML, one entry per tip)\n  tips-card.js        ← card navigation and rendering logic\ntip.css               ← card styling (swap font via --tip-font CSS variable)\nindex.qmd             ← home page with the tip card embedded\ncontent/\n  tip-images/         ← thumbnail images (auto-populated by GitHub Action)\n  tips_contribute.qmd ← this page\n.github/\n  ISSUE_TEMPLATE/\n    submit-a-tip.yml  ← structured tip submission form\n  workflows/\n    add-tip.yml       ← automation: tip-accepted label → parse → commit → deploy\n    deploy.yml        ← Quarto render + GitHub Pages deploy"
-  },
-  {
-    "objectID": "content/dashboard.html",
-    "href": "content/dashboard.html",
-    "title": "Examples Dashboard",
-    "section": "",
     "text": "Need Instructions? Here you go!\n\nexamples  = transpose(r_examples)\nallTools  = r_all_tools\nallKws    = r_all_keywords\nsubmitUrl = r_submit_url\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nhtml`\n&lt;div class=\"dash-header\"&gt;\n  &lt;div class=\"dash-header-inner\"&gt;\n    &lt;div class=\"dash-eyebrow\"&gt;Resource Library&lt;/div&gt;\n    &lt;h1 class=\"dash-title\"&gt;Open Science Tools Dashboard&lt;/h1&gt;\n    &lt;p class=\"dash-subtitle\"&gt;\n      Discover community-contributed examples across tools and topics.\n      Filter below, or\n      &lt;a href=\"${submitUrl}\" target=\"_blank\" rel=\"noopener\" class=\"submit-link\"&gt;\n        submit your own ↗\n      &lt;/a&gt;\n    &lt;/p&gt;\n  &lt;/div&gt;\n&lt;/div&gt;`\n\n\n\n\n\n\n\nviewof rawSearch = Inputs.text({\n  placeholder: \"Search by title, description, author…\",\n  label: null,\n  submit: false,\n  attributes: { \"aria-label\": \"Search examples\" }\n})\n\n// ── Tools multi-select ────────────────────────────────────────────────────────\nviewof rawTools = Inputs.select(allTools, {\n  label: \"Filter by Tool\",\n  multiple: true,\n  size: Math.min(allTools.length, 8),\n  attributes: { \"aria-label\": \"Filter by tool type\" }\n})\n\n// ── Keywords multi-select ─────────────────────────────────────────────────────\nviewof rawKeywords = Inputs.select(allKws, {\n  label: \"Filter by Keyword\",\n  multiple: true,\n  size: Math.min(allKws.length, 8),\n  attributes: { \"aria-label\": \"Filter by keyword\" }\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nselectedTools    = Array.from(rawTools)\nselectedKeywords = Array.from(rawKeywords)\nsearchQuery      = rawSearch.toLowerCase().trim()\n\n// Filter examples — OR logic within tools, OR logic within keywords\nfiltered = examples.filter(ex =&gt; {\n  // 1. Text search across title, description, author, tags\n  const textMatch =\n    !searchQuery ||\n    ex.title.toLowerCase().includes(searchQuery) ||\n    ex.description.toLowerCase().includes(searchQuery) ||\n    (ex.author || \"\").toLowerCase().includes(searchQuery) ||\n    ex.tools.toLowerCase().includes(searchQuery) ||\n    ex.keywords.toLowerCase().includes(searchQuery)\n\n  // 2. Tools filter: passes if no tools selected, OR example has ≥1 match\n  const exTools  = ex.tools ? ex.tools.split(\"|\").map(t =&gt; t.trim()) : []\n  const toolMatch =\n    selectedTools.length === 0 ||\n    selectedTools.some(t =&gt; exTools.includes(t))\n\n  // 3. Keywords filter: same OR logic\n  const exKws   = ex.keywords ? ex.keywords.split(\"|\").map(k =&gt; k.trim()) : []\n  const kwMatch =\n    selectedKeywords.length === 0 ||\n    selectedKeywords.some(k =&gt; exKws.includes(k))\n\n  return textMatch && toolMatch && kwMatch\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nfunction clearText(viewofEl) {\n  const input = viewofEl.querySelector(\"input\")\n  if (input) { input.value = \"\"; input.dispatchEvent(new Event(\"input\", { bubbles: true })) }\n}\n\nfunction clearSelect(viewofEl) {\n  const select = viewofEl.querySelector(\"select\")\n  if (select) {\n    Array.from(select.options).forEach(o =&gt; { o.selected = false })\n    select.dispatchEvent(new Event(\"input\", { bubbles: true }))\n  }\n}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nhtml`\n&lt;div class=\"results-bar\"&gt;\n  &lt;span class=\"results-count\"&gt;\n    ${filtered.length === examples.length\n      ? `Showing all &lt;strong&gt;${examples.length}&lt;/strong&gt; examples`\n      : `Showing &lt;strong&gt;${filtered.length}&lt;/strong&gt; of ${examples.length} examples`}\n  &lt;/span&gt;\n  ${(selectedTools.length &gt; 0 || selectedKeywords.length &gt; 0 || searchQuery)\n    ? html`&lt;button class=\"clear-btn\" onclick=${() =&gt; {\n        clearText(viewof rawSearch)\n        clearSelect(viewof rawTools)\n        clearSelect(viewof rawKeywords)\n      }}&gt;✕ Clear all filters&lt;/button&gt;`\n    : \"\"}\n&lt;/div&gt;`\n\n\n\n\n\n\n\nfunction renderTag(label, type) {\n  return html`&lt;span class=\"tag tag-${type}\"&gt;${label}&lt;/span&gt;`\n}\n\n// ── Card renderer ──────────────────────────────────────────────────────────────\nfunction renderCard(ex) {\n  const toolTags = ex.tools\n    ? ex.tools.split(\"|\").map(t =&gt; renderTag(t.trim(), \"tool\"))\n    : []\n  const kwTags = ex.keywords\n    ? ex.keywords.split(\"|\").map(k =&gt; renderTag(k.trim(), \"keyword\"))\n    : []\n\n  const hasImage = ex.image &&\n    !ex.image.endsWith(\"/\") &&\n    ex.image !== \"\"\n\n  return html`\n    &lt;article class=\"ex-card\"&gt;\n      &lt;div class=\"card-img-wrap ${hasImage ? \"\" : \"card-img-placeholder\"}\"&gt;\n        ${hasImage\n          ? html`&lt;img\n               src=\"${ex.image}\"\n               alt=\"${ex.title}\"\n               class=\"card-img\"\n               loading=\"lazy\"\n               onerror=\"this.parentElement.classList.add('card-img-placeholder'); this.remove()\"\n             /&gt;`\n          : html`&lt;span class=\"placeholder-icon\" aria-hidden=\"true\"&gt;◈&lt;/span&gt;`}\n      &lt;/div&gt;\n      &lt;div class=\"card-body\"&gt;\n        &lt;h3 class=\"card-title\"&gt;\n          &lt;a href=\"${ex.url}\" target=\"_blank\" rel=\"noopener\"&gt;${ex.title}&lt;/a&gt;\n        &lt;/h3&gt;\n        &lt;p class=\"card-desc\"&gt;${ex.description}&lt;/p&gt;\n        ${ex.author\n          ? html`&lt;p class=\"card-author\"&gt;by ${ex.author}&lt;/p&gt;`\n          : \"\"}\n        &lt;div class=\"card-tags\"&gt;\n          ${toolTags}\n          ${kwTags}\n        &lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/article&gt;`\n}\n\n// ── Render grid or empty state ─────────────────────────────────────────────────\nfiltered.length === 0\n  ? html`\n    &lt;div class=\"empty-state\"&gt;\n      &lt;div class=\"empty-icon\" aria-hidden=\"true\"&gt;◈&lt;/div&gt;\n      &lt;p&gt;No examples match your current filters.&lt;/p&gt;\n      &lt;p&gt;\n        &lt;a href=\"${submitUrl}\" target=\"_blank\" rel=\"noopener\"&gt;\n          Know one that should be here? Submit it ↗\n        &lt;/a&gt;\n      &lt;/p&gt;\n    &lt;/div&gt;`\n  : html`&lt;div class=\"card-grid\"&gt;${filtered.map(renderCard)}&lt;/div&gt;`\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nhtml`\n&lt;div class=\"submit-cta\"&gt;\n  &lt;div class=\"submit-cta-inner\"&gt;\n    &lt;div class=\"submit-icon\" aria-hidden=\"true\"&gt;✦&lt;/div&gt;\n    &lt;h2&gt;Know a great example?&lt;/h2&gt;\n    &lt;p&gt;\n      Contributions from the community keep this dashboard growing.\n      Submit a resource using our GitHub Issue template — an admin will\n      review it and add it to the next site build.\n    &lt;/p&gt;\n    &lt;a href=\"${submitUrl}\" target=\"_blank\" rel=\"noopener\" class=\"submit-btn\"&gt;\n      Submit an Example ↗\n    &lt;/a&gt;\n  &lt;/div&gt;\n&lt;/div&gt;`",
     "crumbs": [
-      "Open Science Dashboard"
+      "Home"
     ]
   }
 ]

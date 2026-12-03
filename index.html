@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -35,22 +70,23 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./content/dashboard.html" rel="next">
+<link href="./content/tips.html" rel="next">
 <link href="./images/favicon.ico" rel="icon">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f1f35c6febc2e7fd84b6d4f0247c7521.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-c416f5c2c4a43df041981ab9af96a5e6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-f1f35c6febc2e7fd84b6d4f0247c7521.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c640b2719eaeb17fb5420fd2c0585557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-c254a194cfaa379b786b0e52de84cf41.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c640b2719eaeb17fb5420fd2c0585557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -78,14 +114,20 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+<script type="ojs-define">
+{"contents":[{"name":"r_examples","value":{"id":[1,2,3,4,5,6,7,8,9,10],"title":["NOAA Fisheries PAM Open Science Site","NOAA Fisheries PAM Research Compendium Template","NOAA Fisheries PAM Lab Manual Template","The Turing Way","rOpenSci Developer Guide","Quarto Gallery","DMPTool","GitHub Community Health Files","Observable Framework","Workflow & Metadata Survey Tools"],"description":["A website with open science practices, designed for NOAA Fisheries PAM teams.\n","A research compendium template (a digital archive of for the components of a research project)\n","A template for developing a Lab Manual for NOAA Fisheries PAM teams. Output to a website.\n","A community-built, collaborative guide to reproducible, ethical, and inclusive data science. Covers version control, project design, communication, and collaboration best practices.\n","Community-developed best practices for open science R package development, peer review, and software engineering. An exemplary open lab manual for a software-focused research community.\n","Showcase of websites, dashboards, reports, and presentations built with Quarto. An excellent reference for seeing what is possible across output formats and disciplines.\n","Web-based tool that guides researchers through creating data management plans (DMPs) aligned with funder requirements. Includes templates for NSF, NIH, and other agencies.\n","Documentation and templates for standardising community health files (CODE_OF_CONDUCT, CONTRIBUTING, issue templates) across an organisation's repositories.\n","Static-site framework for building fast, beautiful data dashboards and reports. Uses Observable JS natively and deploys to any static host including GitHub Pages.\n","Developed for the NOAA Fisheries Passive Acoustic Monitoring Strategic Initiative, this suite of tools allows users to easily build flowcharts, align custom surveys (think: metadata) to these flowcharts, and provides an interface for users to complete surveys for each workflow component. There are also tools for evaluating survey results. While this was designed for the PAM-SI, users can work with the browser-based tools to download workflows (svg, xml, and png) and survey results (csv) for their workflows. They can also use the repository template to rebuild their own personalized version of this repository."],"url":["https://nmfs-ost.github.io/PAM-OpenScience/","https://sael-swfsc.github.io/PAM_template_ResearchCompendium/","https://github.com/nmfs-ost/PAM_template_lab_manual","https://the-turing-way.netlify.app/","https://devguide.ropensci.org/","https://quarto.org/docs/gallery/","https://dmptool.org/","https://docs.github.com/en/communities","https://observablehq.com/framework/","https://github.com/nmfs-ost/PAM-workflows-template"],"tools":["community building|Website|Data Management|Project Management","community building|Website|Project Management","Lab Manual|website|Project Management","Reproducible Reports|Project Management","Lab Manual|community building","Website|Dashboards|Reproducible Reports","Data Management|Project Management","community building|Project Management","Dashboards|Website","Data Management|Visualisation|Project Management"],"keywords":["GitHub|r|template","GitHub|r|tutorials","GitHub|r|tutorials","GitHub|r|python|template","r|GitHub|template","r|python|visualizations|template","cloud|template","GitHub|template","visualizations|GitHub|template","r|python|quarto|template|workflow|interactive"],"image":["/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/pam-open-science-site.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/pam-research-compendium.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/pam-lab-manual-template.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/the-turing-way.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/ropensci-labmanual.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/quarto-gallery.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/dmptool.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/github-community.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/observable-framework.png","/home/runner/work/open-science-dashboard/open-science-dashboard/content/card-images/p-a-m_logo.jpg"],"author":["NMFS-PAM-SI","NMFS-PAM-SI","NMFS-PAM-SI","The Turing Way Community","rOpenSci","Posit PBC","University of California Curation Center","GitHub","Observable","Shannon Rankin/ NOAA Fisheries"],"date_added":["2026-02-24","2026-02-24","2026-02-24","2024-01-15","2024-01-15","2024-02-10","2024-03-01","2024-03-15","2024-04-01","2026-10-23"]}},{"name":"r_all_tools","value":["Another Tool","Code Execution","community building","Dashboards","Data Management","Lab Manual","New Tool","Project Management","Reproducible Reports","Visualisation","website","Website"]},{"name":"r_all_keywords","value":["cloud","docker","github","GitHub","interactive","new-keyword","open-access","python","quarto","r","template","tutorials","visualizations","workflow"]},{"name":"r_submit_url","value":"https://github.com/shannonrankin/open-science-dashboard/issues/new?template=example-submission.yml"}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&amp;family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
 
 
-<link rel="stylesheet" href="tip.css">
+<link rel="stylesheet" href="../dashboard.css">
 </head>
 
-<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -108,6 +150,7 @@ ul.task-list li input[type="checkbox"] {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -137,13 +180,19 @@ ul.task-list li input[type="checkbox"] {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -237,6 +286,7 @@ ul.task-list li input[type="checkbox"] {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -251,13 +301,13 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Home</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Home</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -268,7 +318,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-center sidebar-header">
       <a href="./index.html" class="sidebar-logo-link">
       <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/NOAA_logo.svg" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
@@ -277,7 +327,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="sidebar-tools-main tools-wide">
     <a href="https://shannonrankin.github.io/open-science-dashboard/" title="Open Science Dashboard" class="quarto-navigation-tool px-1" aria-label="Open Science Dashboard"><i class="bi bi-globe"></i></a>
     <a href="https://github.com/shannonrankin/open-science-dashboard" title="Open Science Dashboard" class="quarto-navigation-tool px-1" aria-label="Open Science Dashboard"><i class="bi bi-github"></i></a>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -295,8 +345,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./content/dashboard.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Open Science Dashboard</span></a>
+  <a href="./content/tips.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Science Tips</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -316,17 +366,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
-<main class="content column-page-right" id="quarto-document-content">
+<main class="content column-page-right" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Open Science Dashboard</h1>
-<p class="subtitle lead">Searchable Dashboard with Examples and Templates to Accelerate Adoption of Open Science Workflow</p>
 </div>
 
 
@@ -343,88 +390,383 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<!-- ============================================================
-     Open Science Tip Card
-     Tips are loaded from _code/tips.yaml at render time via
-     the R chunk below, then passed to JS as window.OSTIPS.
-     The site base URL is injected into a <meta> tag so that
-     tips-card.js can resolve image paths absolutely — robust
-     regardless of where in the site the card is rendered.
-     ============================================================ -->
-<!-- site-url injected at render time so JS can build absolute image paths -->
-<meta name="ostip-base-url" content="https://github.com/shannonrankin/open-science-dashboard">
-<script>
-// Tips data injected at render time from _code/tips.yaml
-window.OSTIPS = [{"id":"tip-001","name":"OSF Preregistration","category":"Preregistration","text":"Preregister your study on the Open Science Framework (OSF) before collecting data. Specify your hypotheses, design, and analysis plan. This separates confirmatory from exploratory research and boosts credibility of your findings.","link":"https://help.osf.io/article/158-create-a-preregistration","link_label":"How to preregister on OSF","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-002","name":"FAIR Data Principles","category":"Open Data","text":"Make your data Findable, Accessible, Interoperable, and Reusable (FAIR). Use persistent identifiers like DOIs, add rich metadata, choose open file formats, and apply a clear data license such as CC BY 4.0.","link":"https://www.go-fair.org/fair-principles/","link_label":"Learn about FAIR principles","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-003","name":"README for Data","category":"Reproducibility","text":"Every dataset deserves a README. Document variable names and units, data collection methods, file structure, software requirements, and any known quirks. A good README means your future self—and others—can actually use the data.","link":"https://cornell.ca1.qualtrics.com/jfe/form/SV_8BP4oE6tT0PH0yz","link_label":"Cornell README template","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-004","name":"Zenodo Archiving","category":"Open Data","text":"Archive your code and data on Zenodo to get a citable DOI. Zenodo integrates with GitHub, making it easy to snapshot releases. Your work becomes permanently citable, discoverable, and credit-giving—even if your GitHub URL changes.","link":"https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content","link_label":"GitHub + Zenodo integration guide","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-005","name":"R renv for Reproducibility","category":"Open Tools & Software","text":"Use the {renv} package to create a lockfile that records the exact versions of every R package your project uses. Anyone who runs renv::restore() will get your exact environment—no more 'works on my machine' problems.","link":"https://rstudio.github.io/renv/articles/renv.html","link_label":"Getting started with renv","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-006","name":"CONSORT / STROBE Reporting","category":"Transparent Reporting","text":"Use established reporting guidelines like CONSORT (clinical trials) or STROBE (observational studies) to make sure you report everything readers need to evaluate and replicate your work. Many journals now require checklist submission.","link":"https://www.equator-network.org/","link_label":"Find your reporting guideline at EQUATOR","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-007","name":"ReproHack Events","category":"Community & Collaboration","text":"Join or host a ReproHack—a one-day event where participants attempt to reproduce results from published papers. It's a fun, low-stakes way to practice reproducibility skills, give authors useful feedback, and build community.","link":"https://www.reprohack.org/","link_label":"Find or host a ReproHack","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-008","name":"Registered Reports","category":"Preregistration","text":"Consider submitting a Registered Report: peer review happens before data collection, and acceptance is based on the question and methods—not the outcome. This eliminates publication bias and keeps incentives focused on good science.","link":"https://www.cos.io/initiatives/registered-reports","link_label":"What are Registered Reports?","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"},{"id":"tip-009","name":"Open Peer Review","category":"Transparent Reporting","text":"Opt for open peer review when available—where reviews and reviewer identities are published alongside the paper. This increases accountability, improves review quality, and makes the scientific conversation visible to everyone.","link":"https://peercommunityin.org/","link_label":"Explore Peer Community In (PCI)","image":{},"contributor":"OpenSciTips","date_added":"2025-01-15"}];
-</script>
-<!-- ── Tip Card HTML ──────────────────────────────────────── -->
-<div class="open-sci-tip-wrapper">
+<p>Need Instructions? <a href="https://shannonrankin.github.io/open-science-dashboard/content/instructions.html">Here you go!</a></p>
+<div id="data" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="129" data-source-offset="-111"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 128;"><span id="cb1-129"><a href="#cb1-129" aria-hidden="true" tabindex="-1"></a>examples  <span class="op">=</span> <span class="fu">transpose</span>(r_examples)</span>
+<span id="cb1-130"><a href="#cb1-130" aria-hidden="true" tabindex="-1"></a>allTools  <span class="op">=</span> r_all_tools</span>
+<span id="cb1-131"><a href="#cb1-131" aria-hidden="true" tabindex="-1"></a>allKws    <span class="op">=</span> r_all_keywords</span>
+<span id="cb1-132"><a href="#cb1-132" aria-hidden="true" tabindex="-1"></a>submitUrl <span class="op">=</span> r_submit_url</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="data-1">
+<div id="ojs-cell-1-1" data-nodetype="declaration">
 
-  <p class="tip-section-label">✨ Open Science Tip</p>
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="data-2">
+<div id="ojs-cell-1-2" data-nodetype="declaration">
 
-  <div class="tip-card" id="os-tip-card" data-category="">
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="data-3">
+<div id="ojs-cell-1-3" data-nodetype="declaration">
 
-    <!-- Category badge -->
-    <div class="tip-category-badge">
-      <span>💡</span><span>Open Science</span>
-    </div>
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="data-4">
+<div id="ojs-cell-1-4" data-nodetype="declaration">
 
-    <!-- Header: name + optional thumbnail -->
-    <div class="tip-header">
-      <h3 class="tip-name anchored">Loading tip…</h3>
-      <img class="tip-thumb" src="" alt="" style="display:none;">
-    </div>
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="136" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 135;"><span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`</span></span>
+<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;div class="dash-header"&gt;</span></span>
+<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;div class="dash-header-inner"&gt;</span></span>
+<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div class="dash-eyebrow"&gt;Resource Library&lt;/div&gt;</span></span>
+<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;h1 class="dash-title"&gt;Open Science Tools Dashboard&lt;/h1&gt;</span></span>
+<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;p class="dash-subtitle"&gt;</span></span>
+<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a><span class="vs">      Discover community-contributed examples across tools and topics.</span></span>
+<span id="cb2-143"><a href="#cb2-143" aria-hidden="true" tabindex="-1"></a><span class="vs">      Filter below, or</span></span>
+<span id="cb2-144"><a href="#cb2-144" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;a href="</span><span class="sc">${</span>submitUrl<span class="sc">}</span><span class="vs">" target="_blank" rel="noopener" class="submit-link"&gt;</span></span>
+<span id="cb2-145"><a href="#cb2-145" aria-hidden="true" tabindex="-1"></a><span class="vs">        submit your own ↗</span></span>
+<span id="cb2-146"><a href="#cb2-146" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;/a&gt;</span></span>
+<span id="cb2-147"><a href="#cb2-147" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/p&gt;</span></span>
+<span id="cb2-148"><a href="#cb2-148" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/div&gt;</span></span>
+<span id="cb2-149"><a href="#cb2-149" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="header" class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="expression">
 
-    <!-- Tip text -->
-    <p class="tip-text"></p>
+</div>
+</div>
+</div>
+<div id="controls" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="158" data-source-offset="-83"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 157;"><span id="cb3-158"><a href="#cb3-158" aria-hidden="true" tabindex="-1"></a>viewof rawSearch <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">text</span>({</span>
+<span id="cb3-159"><a href="#cb3-159" aria-hidden="true" tabindex="-1"></a>  <span class="dt">placeholder</span><span class="op">:</span> <span class="st">"Search by title, description, author…"</span><span class="op">,</span></span>
+<span id="cb3-160"><a href="#cb3-160" aria-hidden="true" tabindex="-1"></a>  <span class="dt">label</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span></span>
+<span id="cb3-161"><a href="#cb3-161" aria-hidden="true" tabindex="-1"></a>  <span class="dt">submit</span><span class="op">:</span> <span class="kw">false</span><span class="op">,</span></span>
+<span id="cb3-162"><a href="#cb3-162" aria-hidden="true" tabindex="-1"></a>  <span class="dt">attributes</span><span class="op">:</span> { <span class="st">"aria-label"</span><span class="op">:</span> <span class="st">"Search examples"</span> }</span>
+<span id="cb3-163"><a href="#cb3-163" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb3-164"><a href="#cb3-164" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-165"><a href="#cb3-165" aria-hidden="true" tabindex="-1"></a><span class="co">// ── Tools multi-select ────────────────────────────────────────────────────────</span></span>
+<span id="cb3-166"><a href="#cb3-166" aria-hidden="true" tabindex="-1"></a>viewof rawTools <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(allTools<span class="op">,</span> {</span>
+<span id="cb3-167"><a href="#cb3-167" aria-hidden="true" tabindex="-1"></a>  <span class="dt">label</span><span class="op">:</span> <span class="st">"Filter by Tool"</span><span class="op">,</span></span>
+<span id="cb3-168"><a href="#cb3-168" aria-hidden="true" tabindex="-1"></a>  <span class="dt">multiple</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb3-169"><a href="#cb3-169" aria-hidden="true" tabindex="-1"></a>  <span class="dt">size</span><span class="op">:</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">min</span>(allTools<span class="op">.</span><span class="at">length</span><span class="op">,</span> <span class="dv">8</span>)<span class="op">,</span></span>
+<span id="cb3-170"><a href="#cb3-170" aria-hidden="true" tabindex="-1"></a>  <span class="dt">attributes</span><span class="op">:</span> { <span class="st">"aria-label"</span><span class="op">:</span> <span class="st">"Filter by tool type"</span> }</span>
+<span id="cb3-171"><a href="#cb3-171" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb3-172"><a href="#cb3-172" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-173"><a href="#cb3-173" aria-hidden="true" tabindex="-1"></a><span class="co">// ── Keywords multi-select ─────────────────────────────────────────────────────</span></span>
+<span id="cb3-174"><a href="#cb3-174" aria-hidden="true" tabindex="-1"></a>viewof rawKeywords <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(allKws<span class="op">,</span> {</span>
+<span id="cb3-175"><a href="#cb3-175" aria-hidden="true" tabindex="-1"></a>  <span class="dt">label</span><span class="op">:</span> <span class="st">"Filter by Keyword"</span><span class="op">,</span></span>
+<span id="cb3-176"><a href="#cb3-176" aria-hidden="true" tabindex="-1"></a>  <span class="dt">multiple</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb3-177"><a href="#cb3-177" aria-hidden="true" tabindex="-1"></a>  <span class="dt">size</span><span class="op">:</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">min</span>(allKws<span class="op">.</span><span class="at">length</span><span class="op">,</span> <span class="dv">8</span>)<span class="op">,</span></span>
+<span id="cb3-178"><a href="#cb3-178" aria-hidden="true" tabindex="-1"></a>  <span class="dt">attributes</span><span class="op">:</span> { <span class="st">"aria-label"</span><span class="op">:</span> <span class="st">"Filter by keyword"</span> }</span>
+<span id="cb3-179"><a href="#cb3-179" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="controls-1">
+<div id="ojs-cell-3-1" data-nodetype="declaration">
 
-    <!-- Footer: learn more link + controls -->
-    <div class="tip-footer">
-      <a class="tip-learn-link" href="#" target="_blank" rel="noopener">
-        <span class="tip-link-label">Learn more</span>
-        <span class="tip-arrow-icon">→</span>
-      </a>
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="controls-2">
+<div id="ojs-cell-3-2" data-nodetype="declaration">
 
-      <div class="tip-controls">
-        <button class="tip-btn" id="tip-btn-prev" title="Previous tip">← Prev</button>
-        <span class="tip-counter" id="tip-counter">— / —</span>
-        <button class="tip-btn" id="tip-btn-next" title="Next tip">Next →</button>
-        <button class="tip-btn" id="tip-btn-shuffle" title="Shuffle tips">🔀</button>
-      </div>
-    </div>
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="controls-3">
+<div id="ojs-cell-3-3" data-nodetype="declaration">
 
-  </div><!-- /.tip-card -->
+</div>
+</div>
+</div>
+</div>
+<div id="filtering" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="186" data-source-offset="-39"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 185;"><span id="cb4-186"><a href="#cb4-186" aria-hidden="true" tabindex="-1"></a>selectedTools    <span class="op">=</span> <span class="bu">Array</span><span class="op">.</span><span class="fu">from</span>(rawTools)</span>
+<span id="cb4-187"><a href="#cb4-187" aria-hidden="true" tabindex="-1"></a>selectedKeywords <span class="op">=</span> <span class="bu">Array</span><span class="op">.</span><span class="fu">from</span>(rawKeywords)</span>
+<span id="cb4-188"><a href="#cb4-188" aria-hidden="true" tabindex="-1"></a>searchQuery      <span class="op">=</span> rawSearch<span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">trim</span>()</span>
+<span id="cb4-189"><a href="#cb4-189" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-190"><a href="#cb4-190" aria-hidden="true" tabindex="-1"></a><span class="co">// Filter examples — OR logic within tools, OR logic within keywords</span></span>
+<span id="cb4-191"><a href="#cb4-191" aria-hidden="true" tabindex="-1"></a>filtered <span class="op">=</span> examples<span class="op">.</span><span class="fu">filter</span>(ex <span class="kw">=&gt;</span> {</span>
+<span id="cb4-192"><a href="#cb4-192" aria-hidden="true" tabindex="-1"></a>  <span class="co">// 1. Text search across title, description, author, tags</span></span>
+<span id="cb4-193"><a href="#cb4-193" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> textMatch <span class="op">=</span></span>
+<span id="cb4-194"><a href="#cb4-194" aria-hidden="true" tabindex="-1"></a>    <span class="op">!</span>searchQuery <span class="op">||</span></span>
+<span id="cb4-195"><a href="#cb4-195" aria-hidden="true" tabindex="-1"></a>    ex<span class="op">.</span><span class="at">title</span><span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">includes</span>(searchQuery) <span class="op">||</span></span>
+<span id="cb4-196"><a href="#cb4-196" aria-hidden="true" tabindex="-1"></a>    ex<span class="op">.</span><span class="at">description</span><span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">includes</span>(searchQuery) <span class="op">||</span></span>
+<span id="cb4-197"><a href="#cb4-197" aria-hidden="true" tabindex="-1"></a>    (ex<span class="op">.</span><span class="at">author</span> <span class="op">||</span> <span class="st">""</span>)<span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">includes</span>(searchQuery) <span class="op">||</span></span>
+<span id="cb4-198"><a href="#cb4-198" aria-hidden="true" tabindex="-1"></a>    ex<span class="op">.</span><span class="at">tools</span><span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">includes</span>(searchQuery) <span class="op">||</span></span>
+<span id="cb4-199"><a href="#cb4-199" aria-hidden="true" tabindex="-1"></a>    ex<span class="op">.</span><span class="at">keywords</span><span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">includes</span>(searchQuery)</span>
+<span id="cb4-200"><a href="#cb4-200" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-201"><a href="#cb4-201" aria-hidden="true" tabindex="-1"></a>  <span class="co">// 2. Tools filter: passes if no tools selected, OR example has ≥1 match</span></span>
+<span id="cb4-202"><a href="#cb4-202" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> exTools  <span class="op">=</span> ex<span class="op">.</span><span class="at">tools</span> <span class="op">?</span> ex<span class="op">.</span><span class="at">tools</span><span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)<span class="op">.</span><span class="fu">map</span>(t <span class="kw">=&gt;</span> t<span class="op">.</span><span class="fu">trim</span>()) <span class="op">:</span> []</span>
+<span id="cb4-203"><a href="#cb4-203" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> toolMatch <span class="op">=</span></span>
+<span id="cb4-204"><a href="#cb4-204" aria-hidden="true" tabindex="-1"></a>    selectedTools<span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">0</span> <span class="op">||</span></span>
+<span id="cb4-205"><a href="#cb4-205" aria-hidden="true" tabindex="-1"></a>    selectedTools<span class="op">.</span><span class="fu">some</span>(t <span class="kw">=&gt;</span> exTools<span class="op">.</span><span class="fu">includes</span>(t))</span>
+<span id="cb4-206"><a href="#cb4-206" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-207"><a href="#cb4-207" aria-hidden="true" tabindex="-1"></a>  <span class="co">// 3. Keywords filter: same OR logic</span></span>
+<span id="cb4-208"><a href="#cb4-208" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> exKws   <span class="op">=</span> ex<span class="op">.</span><span class="at">keywords</span> <span class="op">?</span> ex<span class="op">.</span><span class="at">keywords</span><span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)<span class="op">.</span><span class="fu">map</span>(k <span class="kw">=&gt;</span> k<span class="op">.</span><span class="fu">trim</span>()) <span class="op">:</span> []</span>
+<span id="cb4-209"><a href="#cb4-209" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> kwMatch <span class="op">=</span></span>
+<span id="cb4-210"><a href="#cb4-210" aria-hidden="true" tabindex="-1"></a>    selectedKeywords<span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">0</span> <span class="op">||</span></span>
+<span id="cb4-211"><a href="#cb4-211" aria-hidden="true" tabindex="-1"></a>    selectedKeywords<span class="op">.</span><span class="fu">some</span>(k <span class="kw">=&gt;</span> exKws<span class="op">.</span><span class="fu">includes</span>(k))</span>
+<span id="cb4-212"><a href="#cb4-212" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-213"><a href="#cb4-213" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> textMatch <span class="op">&amp;&amp;</span> toolMatch <span class="op">&amp;&amp;</span> kwMatch</span>
+<span id="cb4-214"><a href="#cb4-214" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="filtering-1">
+<div id="ojs-cell-4-1" data-nodetype="declaration">
 
-  <!-- Submit link — points to tips_contribute.qmd and GitHub issue form -->
-  <p class="tip-submit-row">
-    Got a tip to share?
-    <a href="content/tips_contribute.html" target="_blank" rel="noopener">Learn how to contribute</a>
-    or
-    <a href="https://github.com/YOUR-ORG/YOUR-REPO/issues/new?template=submit-a-tip.yml" target="_blank" rel="noopener">submit directly via GitHub →</a>
-  </p>
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="filtering-2">
+<div id="ojs-cell-4-2" data-nodetype="declaration">
 
-</div><!-- /.open-sci-tip-wrapper -->
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="filtering-3">
+<div id="ojs-cell-4-3" data-nodetype="declaration">
 
-<!-- Load the tip card JS -->
-<script src="_code/tips-card.js"></script>
-<p><a href="https://shannonrankin.github.io/open-science-dashboard/content/dashboard.html"><img src="content/images/dashboard-click-here-button.png" class="img-fluid" width="409"></a></p>
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="filtering-4">
+<div id="ojs-cell-4-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div id="clear-helper" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="230" data-source-offset="-480"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 229;"><span id="cb5-230"><a href="#cb5-230" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">clearText</span>(viewofEl) {</span>
+<span id="cb5-231"><a href="#cb5-231" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> input <span class="op">=</span> viewofEl<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"input"</span>)</span>
+<span id="cb5-232"><a href="#cb5-232" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (input) { input<span class="op">.</span><span class="at">value</span> <span class="op">=</span> <span class="st">""</span><span class="op">;</span> input<span class="op">.</span><span class="fu">dispatchEvent</span>(<span class="kw">new</span> <span class="bu">Event</span>(<span class="st">"input"</span><span class="op">,</span> { <span class="dt">bubbles</span><span class="op">:</span> <span class="kw">true</span> })) }</span>
+<span id="cb5-233"><a href="#cb5-233" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb5-234"><a href="#cb5-234" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-235"><a href="#cb5-235" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">clearSelect</span>(viewofEl) {</span>
+<span id="cb5-236"><a href="#cb5-236" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> select <span class="op">=</span> viewofEl<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"select"</span>)</span>
+<span id="cb5-237"><a href="#cb5-237" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (select) {</span>
+<span id="cb5-238"><a href="#cb5-238" aria-hidden="true" tabindex="-1"></a>    <span class="bu">Array</span><span class="op">.</span><span class="fu">from</span>(select<span class="op">.</span><span class="at">options</span>)<span class="op">.</span><span class="fu">forEach</span>(o <span class="kw">=&gt;</span> { o<span class="op">.</span><span class="at">selected</span> <span class="op">=</span> <span class="kw">false</span> })</span>
+<span id="cb5-239"><a href="#cb5-239" aria-hidden="true" tabindex="-1"></a>    select<span class="op">.</span><span class="fu">dispatchEvent</span>(<span class="kw">new</span> <span class="bu">Event</span>(<span class="st">"input"</span><span class="op">,</span> { <span class="dt">bubbles</span><span class="op">:</span> <span class="kw">true</span> }))</span>
+<span id="cb5-240"><a href="#cb5-240" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb5-241"><a href="#cb5-241" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="clear-helper-1">
+<div id="ojs-cell-5-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="clear-helper-2">
+<div id="ojs-cell-5-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb6" data-startfrom="245" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 244;"><span id="cb6-245"><a href="#cb6-245" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`</span></span>
+<span id="cb6-246"><a href="#cb6-246" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;div class="results-bar"&gt;</span></span>
+<span id="cb6-247"><a href="#cb6-247" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;span class="results-count"&gt;</span></span>
+<span id="cb6-248"><a href="#cb6-248" aria-hidden="true" tabindex="-1"></a><span class="vs">    </span><span class="sc">${</span>filtered<span class="op">.</span><span class="at">length</span> <span class="op">===</span> examples<span class="op">.</span><span class="at">length</span></span>
+<span id="cb6-249"><a href="#cb6-249" aria-hidden="true" tabindex="-1"></a>      <span class="op">?</span> <span class="vs">`Showing all &lt;strong&gt;</span><span class="sc">${</span>examples<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs">&lt;/strong&gt; examples`</span></span>
+<span id="cb6-250"><a href="#cb6-250" aria-hidden="true" tabindex="-1"></a>      <span class="op">:</span> <span class="vs">`Showing &lt;strong&gt;</span><span class="sc">${</span>filtered<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs">&lt;/strong&gt; of </span><span class="sc">${</span>examples<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs"> examples`</span><span class="sc">}</span></span>
+<span id="cb6-251"><a href="#cb6-251" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/span&gt;</span></span>
+<span id="cb6-252"><a href="#cb6-252" aria-hidden="true" tabindex="-1"></a><span class="vs">  </span><span class="sc">${</span>(selectedTools<span class="op">.</span><span class="at">length</span> <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">||</span> selectedKeywords<span class="op">.</span><span class="at">length</span> <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">||</span> searchQuery)</span>
+<span id="cb6-253"><a href="#cb6-253" aria-hidden="true" tabindex="-1"></a>    <span class="op">?</span> <span class="fu">html</span><span class="vs">`&lt;button class="clear-btn" onclick=</span><span class="sc">${</span>() <span class="kw">=&gt;</span> {</span>
+<span id="cb6-254"><a href="#cb6-254" aria-hidden="true" tabindex="-1"></a>        <span class="fu">clearText</span>(viewof rawSearch)</span>
+<span id="cb6-255"><a href="#cb6-255" aria-hidden="true" tabindex="-1"></a>        <span class="fu">clearSelect</span>(viewof rawTools)</span>
+<span id="cb6-256"><a href="#cb6-256" aria-hidden="true" tabindex="-1"></a>        <span class="fu">clearSelect</span>(viewof rawKeywords)</span>
+<span id="cb6-257"><a href="#cb6-257" aria-hidden="true" tabindex="-1"></a>      }<span class="sc">}</span><span class="vs">&gt;✕ Clear all filters&lt;/button&gt;`</span></span>
+<span id="cb6-258"><a href="#cb6-258" aria-hidden="true" tabindex="-1"></a>    <span class="op">:</span> <span class="st">""</span><span class="sc">}</span></span>
+<span id="cb6-259"><a href="#cb6-259" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="results-bar" class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div id="cards" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb7" data-startfrom="268" data-source-offset="-83"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 267;"><span id="cb7-268"><a href="#cb7-268" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">renderTag</span>(label<span class="op">,</span> type) {</span>
+<span id="cb7-269"><a href="#cb7-269" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> <span class="fu">html</span><span class="vs">`&lt;span class="tag tag-</span><span class="sc">${</span>type<span class="sc">}</span><span class="vs">"&gt;</span><span class="sc">${</span>label<span class="sc">}</span><span class="vs">&lt;/span&gt;`</span></span>
+<span id="cb7-270"><a href="#cb7-270" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb7-271"><a href="#cb7-271" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-272"><a href="#cb7-272" aria-hidden="true" tabindex="-1"></a><span class="co">// ── Card renderer ──────────────────────────────────────────────────────────────</span></span>
+<span id="cb7-273"><a href="#cb7-273" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">renderCard</span>(ex) {</span>
+<span id="cb7-274"><a href="#cb7-274" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> toolTags <span class="op">=</span> ex<span class="op">.</span><span class="at">tools</span></span>
+<span id="cb7-275"><a href="#cb7-275" aria-hidden="true" tabindex="-1"></a>    <span class="op">?</span> ex<span class="op">.</span><span class="at">tools</span><span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)<span class="op">.</span><span class="fu">map</span>(t <span class="kw">=&gt;</span> <span class="fu">renderTag</span>(t<span class="op">.</span><span class="fu">trim</span>()<span class="op">,</span> <span class="st">"tool"</span>))</span>
+<span id="cb7-276"><a href="#cb7-276" aria-hidden="true" tabindex="-1"></a>    <span class="op">:</span> []</span>
+<span id="cb7-277"><a href="#cb7-277" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> kwTags <span class="op">=</span> ex<span class="op">.</span><span class="at">keywords</span></span>
+<span id="cb7-278"><a href="#cb7-278" aria-hidden="true" tabindex="-1"></a>    <span class="op">?</span> ex<span class="op">.</span><span class="at">keywords</span><span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)<span class="op">.</span><span class="fu">map</span>(k <span class="kw">=&gt;</span> <span class="fu">renderTag</span>(k<span class="op">.</span><span class="fu">trim</span>()<span class="op">,</span> <span class="st">"keyword"</span>))</span>
+<span id="cb7-279"><a href="#cb7-279" aria-hidden="true" tabindex="-1"></a>    <span class="op">:</span> []</span>
+<span id="cb7-280"><a href="#cb7-280" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-281"><a href="#cb7-281" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> hasImage <span class="op">=</span> ex<span class="op">.</span><span class="at">image</span> <span class="op">&amp;&amp;</span></span>
+<span id="cb7-282"><a href="#cb7-282" aria-hidden="true" tabindex="-1"></a>    <span class="op">!</span>ex<span class="op">.</span><span class="at">image</span><span class="op">.</span><span class="fu">endsWith</span>(<span class="st">"/"</span>) <span class="op">&amp;&amp;</span></span>
+<span id="cb7-283"><a href="#cb7-283" aria-hidden="true" tabindex="-1"></a>    ex<span class="op">.</span><span class="at">image</span> <span class="op">!==</span> <span class="st">""</span></span>
+<span id="cb7-284"><a href="#cb7-284" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-285"><a href="#cb7-285" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> <span class="fu">html</span><span class="vs">`</span></span>
+<span id="cb7-286"><a href="#cb7-286" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;article class="ex-card"&gt;</span></span>
+<span id="cb7-287"><a href="#cb7-287" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div class="card-img-wrap </span><span class="sc">${</span>hasImage <span class="op">?</span> <span class="st">""</span> <span class="op">:</span> <span class="st">"card-img-placeholder"</span><span class="sc">}</span><span class="vs">"&gt;</span></span>
+<span id="cb7-288"><a href="#cb7-288" aria-hidden="true" tabindex="-1"></a><span class="vs">        </span><span class="sc">${</span>hasImage</span>
+<span id="cb7-289"><a href="#cb7-289" aria-hidden="true" tabindex="-1"></a>          <span class="op">?</span> <span class="fu">html</span><span class="vs">`&lt;img</span></span>
+<span id="cb7-290"><a href="#cb7-290" aria-hidden="true" tabindex="-1"></a><span class="vs">               src="</span><span class="sc">${</span>ex<span class="op">.</span><span class="at">image</span><span class="sc">}</span><span class="vs">"</span></span>
+<span id="cb7-291"><a href="#cb7-291" aria-hidden="true" tabindex="-1"></a><span class="vs">               alt="</span><span class="sc">${</span>ex<span class="op">.</span><span class="at">title</span><span class="sc">}</span><span class="vs">"</span></span>
+<span id="cb7-292"><a href="#cb7-292" aria-hidden="true" tabindex="-1"></a><span class="vs">               class="card-img"</span></span>
+<span id="cb7-293"><a href="#cb7-293" aria-hidden="true" tabindex="-1"></a><span class="vs">               loading="lazy"</span></span>
+<span id="cb7-294"><a href="#cb7-294" aria-hidden="true" tabindex="-1"></a><span class="vs">               onerror="this.parentElement.classList.add('card-img-placeholder'); this.remove()"</span></span>
+<span id="cb7-295"><a href="#cb7-295" aria-hidden="true" tabindex="-1"></a><span class="vs">             /&gt;`</span></span>
+<span id="cb7-296"><a href="#cb7-296" aria-hidden="true" tabindex="-1"></a>          <span class="op">:</span> <span class="fu">html</span><span class="vs">`&lt;span class="placeholder-icon" aria-hidden="true"&gt;◈&lt;/span&gt;`</span><span class="sc">}</span></span>
+<span id="cb7-297"><a href="#cb7-297" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;/div&gt;</span></span>
+<span id="cb7-298"><a href="#cb7-298" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div class="card-body"&gt;</span></span>
+<span id="cb7-299"><a href="#cb7-299" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;h3 class="card-title"&gt;</span></span>
+<span id="cb7-300"><a href="#cb7-300" aria-hidden="true" tabindex="-1"></a><span class="vs">          &lt;a href="</span><span class="sc">${</span>ex<span class="op">.</span><span class="at">url</span><span class="sc">}</span><span class="vs">" target="_blank" rel="noopener"&gt;</span><span class="sc">${</span>ex<span class="op">.</span><span class="at">title</span><span class="sc">}</span><span class="vs">&lt;/a&gt;</span></span>
+<span id="cb7-301"><a href="#cb7-301" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;/h3&gt;</span></span>
+<span id="cb7-302"><a href="#cb7-302" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;p class="card-desc"&gt;</span><span class="sc">${</span>ex<span class="op">.</span><span class="at">description</span><span class="sc">}</span><span class="vs">&lt;/p&gt;</span></span>
+<span id="cb7-303"><a href="#cb7-303" aria-hidden="true" tabindex="-1"></a><span class="vs">        </span><span class="sc">${</span>ex<span class="op">.</span><span class="at">author</span></span>
+<span id="cb7-304"><a href="#cb7-304" aria-hidden="true" tabindex="-1"></a>          <span class="op">?</span> <span class="fu">html</span><span class="vs">`&lt;p class="card-author"&gt;by </span><span class="sc">${</span>ex<span class="op">.</span><span class="at">author</span><span class="sc">}</span><span class="vs">&lt;/p&gt;`</span></span>
+<span id="cb7-305"><a href="#cb7-305" aria-hidden="true" tabindex="-1"></a>          <span class="op">:</span> <span class="st">""</span><span class="sc">}</span></span>
+<span id="cb7-306"><a href="#cb7-306" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;div class="card-tags"&gt;</span></span>
+<span id="cb7-307"><a href="#cb7-307" aria-hidden="true" tabindex="-1"></a><span class="vs">          </span><span class="sc">${</span>toolTags<span class="sc">}</span></span>
+<span id="cb7-308"><a href="#cb7-308" aria-hidden="true" tabindex="-1"></a><span class="vs">          </span><span class="sc">${</span>kwTags<span class="sc">}</span></span>
+<span id="cb7-309"><a href="#cb7-309" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;/div&gt;</span></span>
+<span id="cb7-310"><a href="#cb7-310" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;/div&gt;</span></span>
+<span id="cb7-311"><a href="#cb7-311" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/article&gt;`</span></span>
+<span id="cb7-312"><a href="#cb7-312" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb7-313"><a href="#cb7-313" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-314"><a href="#cb7-314" aria-hidden="true" tabindex="-1"></a><span class="co">// ── Render grid or empty state ─────────────────────────────────────────────────</span></span>
+<span id="cb7-315"><a href="#cb7-315" aria-hidden="true" tabindex="-1"></a>filtered<span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">0</span></span>
+<span id="cb7-316"><a href="#cb7-316" aria-hidden="true" tabindex="-1"></a>  <span class="op">?</span> <span class="fu">html</span><span class="vs">`</span></span>
+<span id="cb7-317"><a href="#cb7-317" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div class="empty-state"&gt;</span></span>
+<span id="cb7-318"><a href="#cb7-318" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div class="empty-icon" aria-hidden="true"&gt;◈&lt;/div&gt;</span></span>
+<span id="cb7-319"><a href="#cb7-319" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;p&gt;No examples match your current filters.&lt;/p&gt;</span></span>
+<span id="cb7-320"><a href="#cb7-320" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;p&gt;</span></span>
+<span id="cb7-321"><a href="#cb7-321" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;a href="</span><span class="sc">${</span>submitUrl<span class="sc">}</span><span class="vs">" target="_blank" rel="noopener"&gt;</span></span>
+<span id="cb7-322"><a href="#cb7-322" aria-hidden="true" tabindex="-1"></a><span class="vs">          Know one that should be here? Submit it ↗</span></span>
+<span id="cb7-323"><a href="#cb7-323" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;/a&gt;</span></span>
+<span id="cb7-324"><a href="#cb7-324" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;/p&gt;</span></span>
+<span id="cb7-325"><a href="#cb7-325" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/div&gt;`</span></span>
+<span id="cb7-326"><a href="#cb7-326" aria-hidden="true" tabindex="-1"></a>  <span class="op">:</span> <span class="fu">html</span><span class="vs">`&lt;div class="card-grid"&gt;</span><span class="sc">${</span>filtered<span class="op">.</span><span class="fu">map</span>(renderCard)<span class="sc">}</span><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="cards-1">
+<div id="ojs-cell-7-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="cards-2">
+<div id="ojs-cell-7-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div id="cards-3">
+<div id="ojs-cell-7-3" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb8" data-startfrom="330" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 329;"><span id="cb8-330"><a href="#cb8-330" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`</span></span>
+<span id="cb8-331"><a href="#cb8-331" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;div class="submit-cta"&gt;</span></span>
+<span id="cb8-332"><a href="#cb8-332" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;div class="submit-cta-inner"&gt;</span></span>
+<span id="cb8-333"><a href="#cb8-333" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div class="submit-icon" aria-hidden="true"&gt;✦&lt;/div&gt;</span></span>
+<span id="cb8-334"><a href="#cb8-334" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;h2&gt;Know a great example?&lt;/h2&gt;</span></span>
+<span id="cb8-335"><a href="#cb8-335" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;p&gt;</span></span>
+<span id="cb8-336"><a href="#cb8-336" aria-hidden="true" tabindex="-1"></a><span class="vs">      Contributions from the community keep this dashboard growing.</span></span>
+<span id="cb8-337"><a href="#cb8-337" aria-hidden="true" tabindex="-1"></a><span class="vs">      Submit a resource using our GitHub Issue template — an admin will</span></span>
+<span id="cb8-338"><a href="#cb8-338" aria-hidden="true" tabindex="-1"></a><span class="vs">      review it and add it to the next site build.</span></span>
+<span id="cb8-339"><a href="#cb8-339" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/p&gt;</span></span>
+<span id="cb8-340"><a href="#cb8-340" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;a href="</span><span class="sc">${</span>submitUrl<span class="sc">}</span><span class="vs">" target="_blank" rel="noopener" class="submit-btn"&gt;</span></span>
+<span id="cb8-341"><a href="#cb8-341" aria-hidden="true" tabindex="-1"></a><span class="vs">      Submit an Example ↗</span></span>
+<span id="cb8-342"><a href="#cb8-342" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/a&gt;</span></span>
+<span id="cb8-343"><a href="#cb8-343" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/div&gt;</span></span>
+<span id="cb8-344"><a href="#cb8-344" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="submit-cta" class="cell-output cell-output-display">
+<div id="ojs-cell-8" data-nodetype="expression">
+
+</div>
+</div>
+</div>
 
 
 
 </main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IlxuLy8gUmVjZWl2ZSBkYXRhIGluamVjdGVkIGZyb20gUi5cbi8vIHRyYW5zcG9zZSgpIGNvbnZlcnRzIGEgY29sdW1uYXIgZGF0YS1mcmFtZSBvYmplY3Qg4oaSIGFycmF5IG9mIHJvdy1vYmplY3RzLlxuZXhhbXBsZXMgID0gdHJhbnNwb3NlKHJfZXhhbXBsZXMpXG5hbGxUb29scyAgPSByX2FsbF90b29sc1xuYWxsS3dzICAgID0gcl9hbGxfa2V5d29yZHNcbnN1Ym1pdFVybCA9IHJfc3VibWl0X3VybFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiXG5odG1sYFxuPGRpdiBjbGFzcz1cImRhc2gtaGVhZGVyXCI+XG4gIDxkaXYgY2xhc3M9XCJkYXNoLWhlYWRlci1pbm5lclwiPlxuICAgIDxkaXYgY2xhc3M9XCJkYXNoLWV5ZWJyb3dcIj5SZXNvdXJjZSBMaWJyYXJ5PC9kaXY+XG4gICAgPGgxIGNsYXNzPVwiZGFzaC10aXRsZVwiPk9wZW4gU2NpZW5jZSBUb29scyBEYXNoYm9hcmQ8L2gxPlxuICAgIDxwIGNsYXNzPVwiZGFzaC1zdWJ0aXRsZVwiPlxuICAgICAgRGlzY292ZXIgY29tbXVuaXR5LWNvbnRyaWJ1dGVkIGV4YW1wbGVzIGFjcm9zcyB0b29scyBhbmQgdG9waWNzLlxuICAgICAgRmlsdGVyIGJlbG93LCBvclxuICAgICAgPGEgaHJlZj1cIiR7c3VibWl0VXJsfVwiIHRhcmdldD1cIl9ibGFua1wiIHJlbD1cIm5vb3BlbmVyXCIgY2xhc3M9XCJzdWJtaXQtbGlua1wiPlxuICAgICAgICBzdWJtaXQgeW91ciBvd24g4oaXXG4gICAgICA8L2E+XG4gICAgPC9wPlxuICA8L2Rpdj5cbjwvZGl2PmBcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IlxuLy8g4pSA4pSAIEtleXdvcmQgc2VhcmNoIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgFxudmlld29mIHJhd1NlYXJjaCA9IElucHV0cy50ZXh0KHtcbiAgcGxhY2Vob2xkZXI6IFwiU2VhcmNoIGJ5IHRpdGxlLCBkZXNjcmlwdGlvbiwgYXV0aG9y4oCmXCIsXG4gIGxhYmVsOiBudWxsLFxuICBzdWJtaXQ6IGZhbHNlLFxuICBhdHRyaWJ1dGVzOiB7IFwiYXJpYS1sYWJlbFwiOiBcIlNlYXJjaCBleGFtcGxlc1wiIH1cbn0pXG5cbi8vIOKUgOKUgCBUb29scyBtdWx0aS1zZWxlY3Qg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG52aWV3b2YgcmF3VG9vbHMgPSBJbnB1dHMuc2VsZWN0KGFsbFRvb2xzLCB7XG4gIGxhYmVsOiBcIkZpbHRlciBieSBUb29sXCIsXG4gIG11bHRpcGxlOiB0cnVlLFxuICBzaXplOiBNYXRoLm1pbihhbGxUb29scy5sZW5ndGgsIDgpLFxuICBhdHRyaWJ1dGVzOiB7IFwiYXJpYS1sYWJlbFwiOiBcIkZpbHRlciBieSB0b29sIHR5cGVcIiB9XG59KVxuXG4vLyDilIDilIAgS2V5d29yZHMgbXVsdGktc2VsZWN0IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgFxudmlld29mIHJhd0tleXdvcmRzID0gSW5wdXRzLnNlbGVjdChhbGxLd3MsIHtcbiAgbGFiZWw6IFwiRmlsdGVyIGJ5IEtleXdvcmRcIixcbiAgbXVsdGlwbGU6IHRydWUsXG4gIHNpemU6IE1hdGgubWluKGFsbEt3cy5sZW5ndGgsIDgpLFxuICBhdHRyaWJ1dGVzOiB7IFwiYXJpYS1sYWJlbFwiOiBcIkZpbHRlciBieSBrZXl3b3JkXCIgfVxufSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IlxuLy8gUmVhY3RpdmUgc3RhdGUgZGVyaXZlZCBmcm9tIGlucHV0c1xuc2VsZWN0ZWRUb29scyAgICA9IEFycmF5LmZyb20ocmF3VG9vbHMpXG5zZWxlY3RlZEtleXdvcmRzID0gQXJyYXkuZnJvbShyYXdLZXl3b3JkcylcbnNlYXJjaFF1ZXJ5ICAgICAgPSByYXdTZWFyY2gudG9Mb3dlckNhc2UoKS50cmltKClcblxuLy8gRmlsdGVyIGV4YW1wbGVzIOKAlCBPUiBsb2dpYyB3aXRoaW4gdG9vbHMsIE9SIGxvZ2ljIHdpdGhpbiBrZXl3b3Jkc1xuZmlsdGVyZWQgPSBleGFtcGxlcy5maWx0ZXIoZXggPT4ge1xuICAvLyAxLiBUZXh0IHNlYXJjaCBhY3Jvc3MgdGl0bGUsIGRlc2NyaXB0aW9uLCBhdXRob3IsIHRhZ3NcbiAgY29uc3QgdGV4dE1hdGNoID1cbiAgICAhc2VhcmNoUXVlcnkgfHxcbiAgICBleC50aXRsZS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKHNlYXJjaFF1ZXJ5KSB8fFxuICAgIGV4LmRlc2NyaXB0aW9uLnRvTG93ZXJDYXNlKCkuaW5jbHVkZXMoc2VhcmNoUXVlcnkpIHx8XG4gICAgKGV4LmF1dGhvciB8fCBcIlwiKS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKHNlYXJjaFF1ZXJ5KSB8fFxuICAgIGV4LnRvb2xzLnRvTG93ZXJDYXNlKCkuaW5jbHVkZXMoc2VhcmNoUXVlcnkpIHx8XG4gICAgZXgua2V5d29yZHMudG9Mb3dlckNhc2UoKS5pbmNsdWRlcyhzZWFyY2hRdWVyeSlcblxuICAvLyAyLiBUb29scyBmaWx0ZXI6IHBhc3NlcyBpZiBubyB0b29scyBzZWxlY3RlZCwgT1IgZXhhbXBsZSBoYXMg4omlMSBtYXRjaFxuICBjb25zdCBleFRvb2xzICA9IGV4LnRvb2xzID8gZXgudG9vbHMuc3BsaXQoXCJ8XCIpLm1hcCh0ID0+IHQudHJpbSgpKSA6IFtdXG4gIGNvbnN0IHRvb2xNYXRjaCA9XG4gICAgc2VsZWN0ZWRUb29scy5sZW5ndGggPT09IDAgfHxcbiAgICBzZWxlY3RlZFRvb2xzLnNvbWUodCA9PiBleFRvb2xzLmluY2x1ZGVzKHQpKVxuXG4gIC8vIDMuIEtleXdvcmRzIGZpbHRlcjogc2FtZSBPUiBsb2dpY1xuICBjb25zdCBleEt3cyAgID0gZXgua2V5d29yZHMgPyBleC5rZXl3b3Jkcy5zcGxpdChcInxcIikubWFwKGsgPT4gay50cmltKCkpIDogW11cbiAgY29uc3Qga3dNYXRjaCA9XG4gICAgc2VsZWN0ZWRLZXl3b3Jkcy5sZW5ndGggPT09IDAgfHxcbiAgICBzZWxlY3RlZEtleXdvcmRzLnNvbWUoayA9PiBleEt3cy5pbmNsdWRlcyhrKSlcblxuICByZXR1cm4gdGV4dE1hdGNoICYmIHRvb2xNYXRjaCAmJiBrd01hdGNoXG59KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiXG4vLyBjbGVhcklucHV0KHZpZXdvZk5vZGUsIHZhbHVlKVxuLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG4vLyBJbiBPSlMsIHZpZXdvZiBiaW5kaW5ncyBhcmUgY29uc3RhbnRzIOKAlCB5b3UgY2Fubm90IHJlYXNzaWduIHRoZW0gd2l0aCA9LlxuLy8gVGhlIGNvcnJlY3Qgd2F5IHRvIHJlc2V0IGFuIGlucHV0IHByb2dyYW1tYXRpY2FsbHkgaXMgdG8gbXV0YXRlIHRoZVxuLy8gdW5kZXJseWluZyBET00gZWxlbWVudCBkaXJlY3RseSBhbmQgdGhlbiBkaXNwYXRjaCBhbiBcImlucHV0XCIgZXZlbnQgc28gdGhhdFxuLy8gT0pTJ3MgcmVhY3RpdmUgcnVudGltZSBwaWNrcyB1cCB0aGUgbmV3IHZhbHVlLlxuLy9cbi8vIEZvciBJbnB1dHMudGV4dCAg4oaSIHNldCAudmFsdWUgb24gdGhlIDxpbnB1dD4gY2hpbGRcbi8vIEZvciBJbnB1dHMuc2VsZWN0IChtdWx0aXBsZSkg4oaSIGRlc2VsZWN0IGV2ZXJ5IDxvcHRpb24+IGluIHRoZSA8c2VsZWN0PiBjaGlsZFxuXG5mdW5jdGlvbiBjbGVhclRleHQodmlld29mRWwpIHtcbiAgY29uc3QgaW5wdXQgPSB2aWV3b2ZFbC5xdWVyeVNlbGVjdG9yKFwiaW5wdXRcIilcbiAgaWYgKGlucHV0KSB7IGlucHV0LnZhbHVlID0gXCJcIjsgaW5wdXQuZGlzcGF0Y2hFdmVudChuZXcgRXZlbnQoXCJpbnB1dFwiLCB7IGJ1YmJsZXM6IHRydWUgfSkpIH1cbn1cblxuZnVuY3Rpb24gY2xlYXJTZWxlY3Qodmlld29mRWwpIHtcbiAgY29uc3Qgc2VsZWN0ID0gdmlld29mRWwucXVlcnlTZWxlY3RvcihcInNlbGVjdFwiKVxuICBpZiAoc2VsZWN0KSB7XG4gICAgQXJyYXkuZnJvbShzZWxlY3Qub3B0aW9ucykuZm9yRWFjaChvID0+IHsgby5zZWxlY3RlZCA9IGZhbHNlIH0pXG4gICAgc2VsZWN0LmRpc3BhdGNoRXZlbnQobmV3IEV2ZW50KFwiaW5wdXRcIiwgeyBidWJibGVzOiB0cnVlIH0pKVxuICB9XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTYiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJcbmh0bWxgXG48ZGl2IGNsYXNzPVwicmVzdWx0cy1iYXJcIj5cbiAgPHNwYW4gY2xhc3M9XCJyZXN1bHRzLWNvdW50XCI+XG4gICAgJHtmaWx0ZXJlZC5sZW5ndGggPT09IGV4YW1wbGVzLmxlbmd0aFxuICAgICAgPyBgU2hvd2luZyBhbGwgPHN0cm9uZz4ke2V4YW1wbGVzLmxlbmd0aH08L3N0cm9uZz4gZXhhbXBsZXNgXG4gICAgICA6IGBTaG93aW5nIDxzdHJvbmc+JHtmaWx0ZXJlZC5sZW5ndGh9PC9zdHJvbmc+IG9mICR7ZXhhbXBsZXMubGVuZ3RofSBleGFtcGxlc2B9XG4gIDwvc3Bhbj5cbiAgJHsoc2VsZWN0ZWRUb29scy5sZW5ndGggPiAwIHx8IHNlbGVjdGVkS2V5d29yZHMubGVuZ3RoID4gMCB8fCBzZWFyY2hRdWVyeSlcbiAgICA/IGh0bWxgPGJ1dHRvbiBjbGFzcz1cImNsZWFyLWJ0blwiIG9uY2xpY2s9JHsoKSA9PiB7XG4gICAgICAgIGNsZWFyVGV4dCh2aWV3b2YgcmF3U2VhcmNoKVxuICAgICAgICBjbGVhclNlbGVjdCh2aWV3b2YgcmF3VG9vbHMpXG4gICAgICAgIGNsZWFyU2VsZWN0KHZpZXdvZiByYXdLZXl3b3JkcylcbiAgICAgIH19PuKclSBDbGVhciBhbGwgZmlsdGVyczwvYnV0dG9uPmBcbiAgICA6IFwiXCJ9XG48L2Rpdj5gXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTciLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJcbi8vIOKUgOKUgCBUYWcgcmVuZGVyZXIg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG5mdW5jdGlvbiByZW5kZXJUYWcobGFiZWwsIHR5cGUpIHtcbiAgcmV0dXJuIGh0bWxgPHNwYW4gY2xhc3M9XCJ0YWcgdGFnLSR7dHlwZX1cIj4ke2xhYmVsfTwvc3Bhbj5gXG59XG5cbi8vIOKUgOKUgCBDYXJkIHJlbmRlcmVyIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgFxuZnVuY3Rpb24gcmVuZGVyQ2FyZChleCkge1xuICBjb25zdCB0b29sVGFncyA9IGV4LnRvb2xzXG4gICAgPyBleC50b29scy5zcGxpdChcInxcIikubWFwKHQgPT4gcmVuZGVyVGFnKHQudHJpbSgpLCBcInRvb2xcIikpXG4gICAgOiBbXVxuICBjb25zdCBrd1RhZ3MgPSBleC5rZXl3b3Jkc1xuICAgID8gZXgua2V5d29yZHMuc3BsaXQoXCJ8XCIpLm1hcChrID0+IHJlbmRlclRhZyhrLnRyaW0oKSwgXCJrZXl3b3JkXCIpKVxuICAgIDogW11cblxuICBjb25zdCBoYXNJbWFnZSA9IGV4LmltYWdlICYmXG4gICAgIWV4LmltYWdlLmVuZHNXaXRoKFwiL1wiKSAmJlxuICAgIGV4LmltYWdlICE9PSBcIlwiXG5cbiAgcmV0dXJuIGh0bWxgXG4gICAgPGFydGljbGUgY2xhc3M9XCJleC1jYXJkXCI+XG4gICAgICA8ZGl2IGNsYXNzPVwiY2FyZC1pbWctd3JhcCAke2hhc0ltYWdlID8gXCJcIiA6IFwiY2FyZC1pbWctcGxhY2Vob2xkZXJcIn1cIj5cbiAgICAgICAgJHtoYXNJbWFnZVxuICAgICAgICAgID8gaHRtbGA8aW1nXG4gICAgICAgICAgICAgICBzcmM9XCIke2V4LmltYWdlfVwiXG4gICAgICAgICAgICAgICBhbHQ9XCIke2V4LnRpdGxlfVwiXG4gICAgICAgICAgICAgICBjbGFzcz1cImNhcmQtaW1nXCJcbiAgICAgICAgICAgICAgIGxvYWRpbmc9XCJsYXp5XCJcbiAgICAgICAgICAgICAgIG9uZXJyb3I9XCJ0aGlzLnBhcmVudEVsZW1lbnQuY2xhc3NMaXN0LmFkZCgnY2FyZC1pbWctcGxhY2Vob2xkZXInKTsgdGhpcy5yZW1vdmUoKVwiXG4gICAgICAgICAgICAgLz5gXG4gICAgICAgICAgOiBodG1sYDxzcGFuIGNsYXNzPVwicGxhY2Vob2xkZXItaWNvblwiIGFyaWEtaGlkZGVuPVwidHJ1ZVwiPuKXiDwvc3Bhbj5gfVxuICAgICAgPC9kaXY+XG4gICAgICA8ZGl2IGNsYXNzPVwiY2FyZC1ib2R5XCI+XG4gICAgICAgIDxoMyBjbGFzcz1cImNhcmQtdGl0bGVcIj5cbiAgICAgICAgICA8YSBocmVmPVwiJHtleC51cmx9XCIgdGFyZ2V0PVwiX2JsYW5rXCIgcmVsPVwibm9vcGVuZXJcIj4ke2V4LnRpdGxlfTwvYT5cbiAgICAgICAgPC9oMz5cbiAgICAgICAgPHAgY2xhc3M9XCJjYXJkLWRlc2NcIj4ke2V4LmRlc2NyaXB0aW9ufTwvcD5cbiAgICAgICAgJHtleC5hdXRob3JcbiAgICAgICAgICA/IGh0bWxgPHAgY2xhc3M9XCJjYXJkLWF1dGhvclwiPmJ5ICR7ZXguYXV0aG9yfTwvcD5gXG4gICAgICAgICAgOiBcIlwifVxuICAgICAgICA8ZGl2IGNsYXNzPVwiY2FyZC10YWdzXCI+XG4gICAgICAgICAgJHt0b29sVGFnc31cbiAgICAgICAgICAke2t3VGFnc31cbiAgICAgICAgPC9kaXY+XG4gICAgICA8L2Rpdj5cbiAgICA8L2FydGljbGU+YFxufVxuXG4vLyDilIDilIAgUmVuZGVyIGdyaWQgb3IgZW1wdHkgc3RhdGUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG5maWx0ZXJlZC5sZW5ndGggPT09IDBcbiAgPyBodG1sYFxuICAgIDxkaXYgY2xhc3M9XCJlbXB0eS1zdGF0ZVwiPlxuICAgICAgPGRpdiBjbGFzcz1cImVtcHR5LWljb25cIiBhcmlhLWhpZGRlbj1cInRydWVcIj7il4g8L2Rpdj5cbiAgICAgIDxwPk5vIGV4YW1wbGVzIG1hdGNoIHlvdXIgY3VycmVudCBmaWx0ZXJzLjwvcD5cbiAgICAgIDxwPlxuICAgICAgICA8YSBocmVmPVwiJHtzdWJtaXRVcmx9XCIgdGFyZ2V0PVwiX2JsYW5rXCIgcmVsPVwibm9vcGVuZXJcIj5cbiAgICAgICAgICBLbm93IG9uZSB0aGF0IHNob3VsZCBiZSBoZXJlPyBTdWJtaXQgaXQg4oaXXG4gICAgICAgIDwvYT5cbiAgICAgIDwvcD5cbiAgICA8L2Rpdj5gXG4gIDogaHRtbGA8ZGl2IGNsYXNzPVwiY2FyZC1ncmlkXCI+JHtmaWx0ZXJlZC5tYXAocmVuZGVyQ2FyZCl9PC9kaXY+YFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC04IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiXG5odG1sYFxuPGRpdiBjbGFzcz1cInN1Ym1pdC1jdGFcIj5cbiAgPGRpdiBjbGFzcz1cInN1Ym1pdC1jdGEtaW5uZXJcIj5cbiAgICA8ZGl2IGNsYXNzPVwic3VibWl0LWljb25cIiBhcmlhLWhpZGRlbj1cInRydWVcIj7inKY8L2Rpdj5cbiAgICA8aDI+S25vdyBhIGdyZWF0IGV4YW1wbGU/PC9oMj5cbiAgICA8cD5cbiAgICAgIENvbnRyaWJ1dGlvbnMgZnJvbSB0aGUgY29tbXVuaXR5IGtlZXAgdGhpcyBkYXNoYm9hcmQgZ3Jvd2luZy5cbiAgICAgIFN1Ym1pdCBhIHJlc291cmNlIHVzaW5nIG91ciBHaXRIdWIgSXNzdWUgdGVtcGxhdGUg4oCUIGFuIGFkbWluIHdpbGxcbiAgICAgIHJldmlldyBpdCBhbmQgYWRkIGl0IHRvIHRoZSBuZXh0IHNpdGUgYnVpbGQuXG4gICAgPC9wPlxuICAgIDxhIGhyZWY9XCIke3N1Ym1pdFVybH1cIiB0YXJnZXQ9XCJfYmxhbmtcIiByZWw9XCJub29wZW5lclwiIGNsYXNzPVwic3VibWl0LWJ0blwiPlxuICAgICAgU3VibWl0IGFuIEV4YW1wbGUg4oaXXG4gICAgPC9hPlxuICA8L2Rpdj5cbjwvZGl2PmBcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgncmF3U2VhcmNoJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3Jhd1Rvb2xzJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3Jhd0tleXdvcmRzJykifV19
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -503,7 +845,8 @@ window.OSTIPS = [{"id":"tip-001","name":"OSF Preregistration","category":"Prereg
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -512,8 +855,69 @@ window.OSTIPS = [{"id":"tip-001","name":"OSF Preregistration","category":"Prereg
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -527,6 +931,7 @@ window.OSTIPS = [{"id":"tip-001","name":"OSF Preregistration","category":"Prereg
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -689,44 +1094,54 @@ window.OSTIPS = [{"id":"tip-001","name":"OSF Preregistration","category":"Prereg
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -825,12 +1240,15 @@ window.OSTIPS = [{"id":"tip-001","name":"OSF Preregistration","category":"Prereg
     }
   });
   </script>
-<nav class="page-navigation column-page-right">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation column-page-right" aria-label="Page">
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./content/dashboard.html" class="pagination-link" aria-label="Open Science Dashboard">
-        <span class="nav-page-text">Open Science Dashboard</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./content/tips.html" class="pagination-link" aria-label="Open Science Tips">
+        <span class="nav-page-text">Open Science Tips</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
