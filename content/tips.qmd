@@ -28,7 +28,7 @@ library(jsonlite)
 library(here)
 
 tips_raw  <- yaml::read_yaml(here("_code/tips.yaml"))
-tips_json <- jsonlite::toJSON(tips_raw$tips, auto_unbox = TRUE)
+tips_json <- jsonlite::toJSON(tips_raw$tips, auto_unbox = TRUE, null = "null")
 
 # Read site-url from _quarto.yml for robust image path resolution.
 # %||% is the null-coalescing operator — defined inline to avoid
@@ -103,6 +103,5 @@ window.OSTIPS = `r tips_json`;
 </div><!-- /.open-sci-tip-wrapper -->
 
 <!-- Load the tip card JS -->
-<script src="../_code/tips-card.js"></script>
+<script src="../_code/tips-card.js" defer></script>
 ```
-

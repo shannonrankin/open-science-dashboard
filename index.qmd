@@ -243,6 +243,16 @@ function clearSelect(viewofEl) {
     select.dispatchEvent(new Event("input", { bubbles: true }))
   }
 }
+
+function clearFiltersButton(search, tools, keywords) {
+  const button = html`<button class="clear-btn">✕ Clear all filters</button>`
+  button.onclick = () => {
+    clearText(search)
+    clearSelect(tools)
+    clearSelect(keywords)
+  }
+  return button
+}
 ```
 
 ```{ojs}
@@ -256,11 +266,7 @@ html`
       : `Showing <strong>${filtered.length}</strong> of ${examples.length} examples`}
   </span>
   ${(selectedTools.length > 0 || selectedKeywords.length > 0 || searchQuery)
-    ? html`<button class="clear-btn" onclick=${() => {
-        clearText(viewof rawSearch)
-        clearSelect(viewof rawTools)
-        clearSelect(viewof rawKeywords)
-      }}>✕ Clear all filters</button>`
+    ? clearFiltersButton(viewof rawSearch, viewof rawTools, viewof rawKeywords)
     : ""}
 </div>`
 ```
