@@ -4,7 +4,7 @@ format:
   html:
     page-layout: full
     toc: false
-    css: ../dashboard.css
+    css: dashboard.css
     include-in-header:
       text: |
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,17 +30,14 @@ library(jsonlite)
 #   path_data    — location of examples.yaml, resolved from project root by here()
 #   path_taxonomy — location of the shared allowed tools and keywords
 #   img_folder   — image src prefix as seen by the BROWSER once the site is rendered.
-#                  dashboard.qmd lives in content/, and card-images/ is a sibling
-#                  folder at content/card-images/. Quarto copies both to the same
-#                  output directory, so the browser resolves "card-images/foo.png"
-#                  relative to the HTML file — correct for content/card-images/.
-#                  If you move dashboard.qmd out of content/, adjust this prefix.
+#                  index.qmd lives at the project root, so browser URLs must
+#                  use "content/card-images/foo.png", not filesystem paths.
 #   img_default  — fallback image used when no image field is set in examples.yaml
 #   submit_url   — GitHub new-issue URL (replace YOUR-ORG/YOUR-REPO before deploying)
 #
 path_data   <- here("content", "examples.yaml")
 path_taxonomy <- here("content", "tools_and_keywords.yml")
-img_folder  <- here("content", "card-images")
+img_folder  <- "content/card-images"
 img_default <- paste0(img_folder, "/placeholder.svg")
 submit_url  <- paste0(
   "https://github.com/shannonrankin/open-science-dashboard",
@@ -62,7 +59,7 @@ examples <- map(examples, function(ex) {
   # ── Image path ────────────────────────────────────────────────────────────
   # examples.yaml accepts either:
   #   - A bare filename:  "my-project.png"
-  #     -> prefixed with img_folder -> "card-images/my-project.png"
+  #     -> prefixed with img_folder -> "content/card-images/my-project.png"
   #     -> file must exist in content/card-images/
   #   - A full external URL: "https://example.com/screenshot.png"
   #     -> used as-is, no local file needed
@@ -152,7 +149,7 @@ html`
 ```
 
 ```{ojs}
-//| label: controls
+//| label: search
 
 // ── Keyword search ────────────────────────────────────────────────────────────
 viewof rawSearch = Inputs.text({
@@ -161,6 +158,11 @@ viewof rawSearch = Inputs.text({
   submit: false,
   attributes: { "aria-label": "Search examples" }
 })
+```
+
+```{ojs}
+//| label: controls
+//| layout-ncol: 2
 
 // ── Tools multi-select ────────────────────────────────────────────────────────
 viewof rawTools = Inputs.select(allTools, {
@@ -178,6 +180,8 @@ viewof rawKeywords = Inputs.select(allKws, {
   attributes: { "aria-label": "Filter by keyword" }
 })
 ```
+
+<small class="text-muted">Hold down the Ctrl (Windows) or Cmd (Mac) key to select multiple options.</small>
 
 ```{ojs}
 //| label: filtering
@@ -239,6 +243,16 @@ function clearSelect(viewofEl) {
     select.dispatchEvent(new Event("input", { bubbles: true }))
   }
 }
+
+function clearFiltersButton(search, tools, keywords) {
+  const button = html`<button class="clear-btn">✕ Clear all filters</button>`
+  button.onclick = () => {
+    clearText(search)
+    clearSelect(tools)
+    clearSelect(keywords)
+  }
+  return button
+}
 ```
 
 ```{ojs}
@@ -252,11 +266,7 @@ html`
       : `Showing <strong>${filtered.length}</strong> of ${examples.length} examples`}
   </span>
   ${(selectedTools.length > 0 || selectedKeywords.length > 0 || searchQuery)
-    ? html`<button class="clear-btn" onclick=${() => {
-        clearText(viewof rawSearch)
-        clearSelect(viewof rawTools)
-        clearSelect(viewof rawKeywords)
-      }}>✕ Clear all filters</button>`
+    ? clearFiltersButton(viewof rawSearch, viewof rawTools, viewof rawKeywords)
     : ""}
 </div>`
 ```

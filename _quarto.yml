@@ -5,8 +5,8 @@ project:
 website: 
   page-navigation: true
   title: "NOAA quarto simple" 
-  site-url: "https://github.com/shannonrankin/open-science-dashboard" 
-  repo-url: "https://shannonrankin.github.io/open-science-dashboard/"
+  site-url: "https://shannonrankin.github.io/open-science-dashboard/"
+  repo-url: "https://github.com/shannonrankin/open-science-dashboard"
   repo-actions: [edit, source, issue]
   favicon: images/favicon.ico
   
@@ -33,7 +33,7 @@ website:
     collapse-level: 1
     contents:
       - href: index.qmd
-        text: Home
+        text: "Find Open Science Tools"
       - href: content/tips.qmd
         text: "Open Science Tips"
       - href: content/givingBack.qmd
@@ -53,6 +53,7 @@ format:
 
 resources:
   - content/card-images/*
+  - _code/tips-card.js
 
 filters:
   - include-files.lua
